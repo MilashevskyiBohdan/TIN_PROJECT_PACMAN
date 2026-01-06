@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pacman Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="menu" class="screen">
+    <h1>Pacman</h1>
+    <button id="startBtn">Start Game</button>
+    <button id="leaderBtn">Leaderboard</button>
+    <button id="exitBtn">Exit</button>
+</div>
+
+<div id="leaderboard" class="screen hidden">
+    <h2>Leaderboard</h2>
+    <ul id="leaderList"></ul>
+    <button id="backBtn">Back</button>
+</div>
+
+<div id="gameUI" class="hidden">
+    <button id="musicBtn">Music: On</button>
+    <button id="sfxBtn">SFX: On</button>
+</div>
+
+<canvas id="game" class="hidden"></canvas>
+
+<div id="nicknameOverlay" class="overlay hidden">
+    <div class="overlay-box">
+        <h2>Game Over</h2>
+        <p>Enter your nickname</p>
+        <input id="nicknameInput" maxlength="12">
+        <div id="nicknameError" class="error"></div>
+        <button id="submitNickname">Submit</button>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

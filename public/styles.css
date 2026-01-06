@@ -1,0 +1,80 @@
+﻿* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.screen {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    z-index: 5;
+}
+
+#game {
+    display: block;
+    margin: auto;
+    background: black;
+    position: relative;
+    z-index: 1;
+}
+
+#gameUI {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 10px;
+    z-index: 20;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 30;
+}
+
+.overlay-box {
+    background: #111;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.overlay-box input {
+    padding: 8px;
+    margin-top: 10px;
+    width: 150px;
+}
+
+
+.hidden {
+    display: none !important;
+    pointer-events: none;
+}
+
+.error {
+    color: #ff4d4d;
+    font-size: 14px;
+    margin-top: 8px;
+    min-height: 18px;
+}
